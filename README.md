@@ -7,9 +7,9 @@
 
 ### Experience
 - **Incoming** @ Kinaxis · Winter 2027
-- **Software Developer Intern** @ Shared Services Canada · Jan 2026 – Aug 2026
-- **Cybersecurity Specialist Intern** @ National Defence (DND) · Sep 2024 – Apr 2025
-- **Software Developer Intern** @ Canada Revenue Agency · Feb 2024 – Apr 2024
+- **Software Engineer Intern** @ Shared Services Canada · Jan 2026 – Aug 2026
+- **Security Engineer Intern** @ National Defence (DND) · Sep 2024 – Apr 2025
+- **Software Engineer Intern** @ Canada Revenue Agency · Feb 2024 – Apr 2024
 
 ### Featured Projects
 **[GTA 6 Wiki](https://gta-6wiki.com)**: unofficial fan wiki for GTA VI, built with Astro and hosted on Cloudflare Pages (source is private)
