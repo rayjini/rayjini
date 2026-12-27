@@ -1,12 +1,12 @@
 <h2>Hi, I'm Rayan Ourdjini</h2>
 
-![Incoming](https://img.shields.io/badge/Kinaxis_Winter_%2727-db1d2f)
+!(https://img.shields.io/badge/Kinaxis_Winter_%2727-db1d2f)
 ![Location](https://img.shields.io/badge/Ottawa%2C_ON-555)
 
 **Computer Science @ Carleton University** · B.Sc., Dec 2027
 
 ### Experience
-- **Incoming** @ Kinaxis · Winter 2027
+- **Software Engineer Intern** @ Kinaxis · Jan 2027 – Present
 - **Software Engineer Intern** @ Shared Services Canada · Jan 2026 – Aug 2026
 - **Security Engineer Intern** @ National Defence (DND) · Sep 2024 – Apr 2025
 - **Software Engineer Intern** @ Canada Revenue Agency · Feb 2024 – Apr 2024
